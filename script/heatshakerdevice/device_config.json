@@ -1,0 +1,15 @@
+{
+  "devices":
+  [
+    {
+      "type":0,
+      "can_id":3
+    },
+    {
+      "type":1,
+      "can_id":38
+    }
+  ],
+  "zlg_can_ip":"10.5.10.122",
+  "http_port": "1234"
+}

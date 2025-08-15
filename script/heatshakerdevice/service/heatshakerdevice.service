@@ -1,0 +1,11 @@
+[Unit]
+Description="Start up heatshakerdevice as daemon"
+After=network.target
+
+[Service]
+Type=simple
+ExecStart=/opt/heatshakerdevice/HeatShakerDevice.sh
+Restart=no
+
+[Install]
+WantedBy=multi-user.target
